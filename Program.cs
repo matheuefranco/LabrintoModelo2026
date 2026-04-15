@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Threading;
 class Labirinto
 {
     private const int limit = 10;
@@ -50,7 +49,7 @@ class Labirinto
             Console.Clear();
             mostrarLabirinto(labirinto);
 
-        }
+        
 
         
     }
