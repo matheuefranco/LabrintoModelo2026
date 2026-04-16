@@ -42,14 +42,32 @@ class Labirinto
     }
 
     static void percorrerLabirinto(char[,] labirinto, int i, int j)
-    {
-        
+    {   
+        Stack<int> pilhaI = new Stack<int>();
+        Stack<int> pilhaJ = new Stack<int>();
+
+        while(true){
+            labirinto[i,j]='v';
+            if(labirinto[i,j+1]=='.')
+            {
+                pilhaI.Push(i);
+                pilhaJ.Push(j);
+                j++;
+            }
+            // else if baixo
+            //else if atras
+            // else cima
+            // volta - pega o pop da pilha
+            // i = pilhaI.pop e j .... i,j = 'x'
+            //se pilha vazio ... impossivel achar
 
             Thread.Sleep(300);
             Console.Clear();
             mostrarLabirinto(labirinto);
 
-        
+        }    
+
+
 
         
     }

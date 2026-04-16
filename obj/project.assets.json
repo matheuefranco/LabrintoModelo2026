@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Labirinto2026\\LabrintoModelo2026\\LabrintoModelo2026.csproj",
+      "projectUniqueName": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Semana 4 - Pilha Encadeada\\Labirinto2026\\LabrintoModelo2026\\LabrintoModelo2026.csproj",
       "projectName": "LabrintoModelo2026",
-      "projectPath": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Labirinto2026\\LabrintoModelo2026\\LabrintoModelo2026.csproj",
+      "projectPath": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Semana 4 - Pilha Encadeada\\Labirinto2026\\LabrintoModelo2026\\LabrintoModelo2026.csproj",
       "packagesPath": "C:\\Users\\franco\\.nuget\\packages\\",
-      "outputPath": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Labirinto2026\\LabrintoModelo2026\\obj\\",
+      "outputPath": "C:\\mef\\IF-Local\\Estrutura de Dados I\\Semana 4 - Pilha Encadeada\\Labirinto2026\\LabrintoModelo2026\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\franco\\AppData\\Roaming\\NuGet\\NuGet.Config"
